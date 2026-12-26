@@ -40,4 +40,12 @@ export type HoldingPage = {
   openToOthers: boolean
 }
 
-export const holdingPage: HoldingPage | null = null
+export const holdingPage: HoldingPage | null = {
+  domain: 'qtbb.org',
+  originalUser: '',
+  appliedOn: 'March 2025',
+  originalUse: '',
+  lastSeenWorking: '',
+  archiveUrl: '',
+  openToOthers: true,
+}
